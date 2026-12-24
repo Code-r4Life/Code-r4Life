@@ -33,9 +33,11 @@ shinjan = {
         "Agentic Workflows"
     ],
     "achievements": [
+        "Best Paper Award – IEEE AISCPS 2026 🏆",
+        "2nd Runner-Up – Odoo × Adamas University Hackathon 2026 🥉",
         "MLX Runner-Up 🥈",
         "BrainoVate Runner-Up 🥈",
-        "Multiple Hackathon Finalist 🏆"
+        "Multiple Hackathon Finalist 🎯"
     ],
     "philosophy": "Build things that solve real problems."
 }
@@ -75,12 +77,12 @@ AI-powered air quality forecasting, source attribution, and autonomous environme
 <tr>
 <td width="50%">
 
-### 📡 [AI-Powered Observability Platform](https://github.com/Code-r4Life/SRE-Copilot)
-[![SRE-Copilot](https://opengraph.githubassets.com/1/Code-r4Life/SRE-Copilot)](https://github.com/Code-r4Life/SRE-Copilot)
+### ✍️ [SaafBol – AI Writing Assistant](https://github.com/Code-r4Life/SaafBol)
+[![SaafBol](https://opengraph.githubassets.com/1/Code-r4Life/SaafBol)](https://github.com/Code-r4Life/SaafBol)
 
-Real-time observability platform combining anomaly detection, telemetry analytics, and LLM-powered incident investigation.
+Local-first Chrome extension that fixes grammar, typos, slang and offensive language using a LoRA fine-tuned CoEdIT model.
 
-`React` `FastAPI` `LangChain` `Groq LLaMA 3.3` `Scikit-learn` `MySQL`
+`Python` `FastAPI` `PyTorch` `CoEdIT + LoRA` `BART` `Chrome Extension (MV3)`
 
 </td>
 <td width="50%">
